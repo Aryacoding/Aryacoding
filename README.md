@@ -1,22 +1,24 @@
-# Hi there, I'm Aryacoding 👋
+<div align="center">
 
-Mahasiswa | Web Developer | Mobile
+```text
+ █████╗ ██████╗ ██╗   ██╗ █████╗  ██████╗ ██████╗ ██████╗ ██╗███╗   ██╗ ██████╗ 
+██╔══██╗██╔══██╗╚██╗ ██╔╝██╔══██╗██╔════╝██╔═══██╗██╔══██╗██║████╗  ██║██╔════╝ 
+███████║██████╔╝ ╚████╔╝ ███████║██║     ██║   ██║██║  ██║██║██╔██╗ ██║██║  ███╗
+██╔══██║██╔══██╗  ╚██╔╝  ██╔══██║██║     ██║   ██║██║  ██║██║██║╚██╗██║██║   ██║
+██║  ██║██║  ██║   ██║   ██║  ██║╚██████╗╚██████╔╝██████╔╝██║██║ ╚████║╚██████╔╝
+╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═════╝ ╚═════╝ ╚═╝╚═╝  ╚═══╝ ╚═════╝ 
+```
 
----
+**`M A H A S I S W A` &nbsp; ◈ &nbsp; `W E B   D E V E L O P E R` &nbsp; ◈ 
 
-## 🌟 Top Repositories
+<br/>
 
-- [**Recyclehub**](https://github.com/Aryacoding/Recyclehub)  
-  *Platform pengelolaan sampah berbasis SDGs.*
-
-- [**Ambatrash**](https://github.com/Aryacoding/Ambatrash)  
-  *versi Mobile Dart Flutter.*
-
----
-
-<p align="left">
-<a href="https://github.com/Aryacoding">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Aryacoding&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Aryacoding&layout=compact&theme=algolia"/>
-</a>
-</p>
+```text
+╭─[ ARYACODING // SYSTEM PROFILE ]─────────────────────────────────────────────╮
+│                                                                              │
+    │   ◈  ROLE       ::   · Web Developer  ·                                      │    
+│   ◈  CORE       ::  React  ·  Javascript  ·  Backend                         │
+│   ◈  STATUS     ::  Building Clean, Scalable Digital Products                │
+│                                                                              │
+╰────────────────────────────────────────────────────────────[ GITHUB // ID ]──╯
+```
